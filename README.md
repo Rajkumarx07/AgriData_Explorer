@@ -39,15 +39,6 @@ Some of the key insights visualized in Power BI:
 
 ---
 
-## 🚀 How to Use
-1. Clone this repository  
-   ```bash
-   git clone https://github.com/your-username/agri-analytics.git
-   ```
-2. Open **Agri.ipynb** in Jupyter Notebook to explore preprocessing steps.  
-3. Open **Agri.pbix** in Power BI Desktop to interact with the dashboard.  
-
----
 
 ## 📌 Future Scope
 - Adding machine learning models for yield prediction  
